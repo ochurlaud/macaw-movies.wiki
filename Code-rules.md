@@ -1,3 +1,4 @@
+[<< Return Home](Home)
 ## Naming
 * English is used for all names (class, function, variable…)
 * camelCase is used for all names
