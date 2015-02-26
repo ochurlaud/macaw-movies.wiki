@@ -1,3 +1,21 @@
+# Person
+```
+{
+    "adult":false,
+    "also_known_as": [
+    ],
+    "biography":"Audrey Justine Tautou is ....",
+    "birthday":"1978-08-09",
+    "deathday":"",
+    "homepage":"",
+    "id":2405,
+    "imdb_id":"nm0851582",
+    "name":"Audrey Tautou",
+    "place_of_birth":"Beaumont, Puy-de-Dôme, France",
+    "popularity":3.85032393540406,
+    "profile_path":"/zVBnztf1vAJg6COSEyrQaUUr2PS.jpg"
+}
+```
 # Movies          
 ```
 {
