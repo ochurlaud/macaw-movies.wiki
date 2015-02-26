@@ -1,4 +1,43 @@
+# Movies by name
+
+**Request:** `http://api.themoviedb.org/3/search/movie?api_key=xxxx&query=auberge`
+```
+{
+    "page":1,
+    "results": [
+        {
+            "adult":false,
+            "backdrop_path":"/uK831vMfGfvZIAmam29IozN0XDe.jpg",
+            "id":1555,
+            "original_title":"L'Auberge Espagnole",
+            "release_date":"2002-05-17",
+            "poster_path":"/j8WacqRgpvsWU9oFSi0nfJf1pWt.jpg",
+            "popularity":0.587795278800469,
+            "title":"The Spanish Apartment",
+            "video":false,
+            "vote_average":6.8,
+            "vote_count":54
+        },
+        {
+            "adult":false,
+            "backdrop_path":"/a4dQvZWZnHH6fD98Jsvu7sgYY2y.jpg",
+            "id":28190,"original_title":"L'auberge rouge",
+            "release_date":"1951-10-19",
+            "poster_path":"/vwCQDXJfQm1ImFdSZD5hkj0dv4B.jpg",
+            "popularity":0.000268089676477193,
+            "title":"The Red Inn",
+            "video":false,
+            "vote_average":7.1,
+            "vote_count":4
+        }
+    ],
+    "total_pages":1,
+    "total_results":2
+}
+```
+
 # Person
+**Request:** `http://api.themoviedb.org/3/person/{id}?api_key=xxxx`
 ```
 {
     "adult":false,
@@ -17,6 +56,7 @@
 }
 ```
 # Movies          
+**Request:** `l_request.setUrl(QUrl("http://api.themoviedb.org/3/movie/{id}?api_key=xxxx&append_to_response=credits`
 ```
 {
     "adult":false,
