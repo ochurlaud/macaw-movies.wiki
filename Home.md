@@ -1,6 +1,5 @@
 # Welcome to the macaw-movies wiki!
 
- * [[Code Rules]]
- * Code organization
- * Main functionment (what the program is supposed to do)
- * [[TMDB-json-responses]]
+We recently moved to KDE so you can find the wiki on https://community.kde.org/Macaw-Movies.
+
+It is slowly being written, take a look and give a hack :)
